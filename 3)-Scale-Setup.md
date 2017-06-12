@@ -1,0 +1,3 @@
+## Scale Setup
+
+Divertsy has been tested and works with DYMO's M10, S100, S250, and S400 USB scales. These scales should be connected via USB to the Android tablet running the Divertsy client. The scale should receive power via the tablet's USB connection. Therefore, ensure the scale is NOT plugged in via its own power adapter and does NOT contain batteries. Depending on your tablet, the scale might not power up unless the Divertsy application is running in the foreground on your Android tablet.

@@ -1,0 +1,9 @@
+### Sync with Google Drive
+
+Divertsy does include limited built-in syncing options with Google Drive. This feature will only work on devices with Google's built in Google Mobile Services which are not included on devices such as the Amazon Fire Tablet. If the sync setting is enabled, Divertsy will upload a CSV file to the root of the Google Drive user's account. After the first save, the file can be moved to a new folder and renamed using the Google Drive application. Since Divertsy holds on to the resource identify, the same file will be updated even after it is renamed and/or moved. 
+
+It has been noticed, if you move the Divertsy file in Google Drive to the trash, but do not permanently delete the file, it can still get updated by the client. You will need to unlink the account in Divertsy's sync setting in order to prevent it from trying to update the file.
+
+If the Divertsy data file is opened in Google Sheets, a copy of the csv data will be made and placed in a new file which may have the same name as the upload data file. Yes, this is confusing. We recommend renaming the sheets version of the file which often has a green icon verse the blue icon for the drive files. The sheets version will not get automatically updated, however the drive version of the file will be if this option is selected in the Divertsy application. The Google Drive account and file can be unlinked in the Sync settings of Divertsy.
+
+Alternatively, the share button inside the Divertsy application will allow you to share the CSV file with other Android apps which can handle CSV data. This can be used to select an email client and send a copy of the collected Divertsy data. The exported data will always all contain all collected data points, not just the ones since the last shared event.
